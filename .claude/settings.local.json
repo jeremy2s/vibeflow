@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: vibeflow project management app\n\nFeatures:\n- Kanban board with drag-and-drop \\(To Do, In Progress, Complete\\)\n- Task priorities \\(Low, Medium, High\\) with color indicators\n- Due dates with smart display \\(Today, Tomorrow, Overdue\\)\n- Labels/tags \\(Bug, Feature, Design, Docs, Refactor, Urgent\\)\n- Quick tasks sidebar with checkbox list\n- Notes area for freeform text\n- Edit modal for full task editing\n- Responsive design for mobile\n- Dark mode with warm editorial aesthetic\n- localStorage persistence\n\nTech stack: Next.js 14, TypeScript, Tailwind CSS, @dnd-kit\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
